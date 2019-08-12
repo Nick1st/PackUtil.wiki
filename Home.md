@@ -1,6 +1,6 @@
 # Feedback Mod Wiki
 Categories:
 ***
-* [Blocks](s)
+* [Blocks](Blocks)
 * [Items](s)
 
