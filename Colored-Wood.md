@@ -1,3 +1,4 @@
 ### Colored Wood
 ***
 Colored Wood was often requested on the Minecraft Feedback Website, but [Mojang stated ](https://feedback.minecraft.net/hc/en-us/articles/360005029872-Previously-Considered-Suggestions#build)that it won´t be added to the game.
+> Dyable/Paintable wood. Current limitations are by design. (3 January 2019)
